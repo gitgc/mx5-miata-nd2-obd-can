@@ -111,27 +111,6 @@
             "deviceType":12
         },
         {
-            "pid":120,
-            "equation":"bitsToUInt(raw, 2, 14) * 0.005 - 40",
-            "obdHeader":0,
-            "channelId":8,
-            "deviceType":12
-        },
-        {
-            "pid":121,
-            "equation":"bitsToUInt(raw, 2, 14) * 0.005 - 40",
-            "obdHeader":0,
-            "channelId":7,
-            "deviceType":12
-        },
-        {
-            "pid":120,
-            "equation":"bitsToInt(raw, 16, 11) * 0.1",
-            "obdHeader":0,
-            "channelId":40,
-            "deviceType":12
-        },
-        {
             "pid":533,
             "equation":"(bytesToUint(raw, 0, 2) - 10000) \/ 360.0",
             "obdHeader":0,

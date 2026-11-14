@@ -53,6 +53,8 @@ The profile is in [`RaceChrono/vehicleProfile.json`](RaceChrono/vehicleProfile.j
 
 FL/FR/RL/RR wheel speeds confirmed by raising the car and manually rotating individual wheels.
 
+Longitudinal Acceleration, Lateral Acceleration and Yaw Rate are documented for reference only and aren't in the profile, because a RaceBox provides that data instead.
+
 ### Verifying the experimental channels
 
 RaceChrono records the phone's (or GPS module's) own acceleration and gyro alongside the CAN channels. After one session:
